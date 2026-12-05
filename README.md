@@ -3,7 +3,7 @@
 **Android RSS Reader — Port of the Enigma2 plugin**
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://www.android.com/)
-[![Version](https://img.shields.io/badge/Version-1.0-blue.svg)](https://github.com/Belfagor2005/RSSReader/releases)
+[![Version](https://img.shields.io/badge/Version-1.0-blue.svg)](https://github.com/Belfagor2005/RSSReaderAPP/releases)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## 📥 Download
 
-Get the latest APK from [**Releases**](https://github.com/Belfagor2005/RSSReader/releases).
+Get the latest APK from [**Releases**](https://github.com/Belfagor2005/RSSReaderAPP/releases).
 
 ---
 
@@ -61,7 +61,7 @@ Get the latest APK from [**Releases**](https://github.com/Belfagor2005/RSSReader
 
 ## 🚀 Installation
 
-1. Download the latest `.apk` from [**Releases**](https://github.com/Belfagor2005/RSSReader/releases)
+1. Download the latest `.apk` from [**Releases**](https://github.com/Belfagor2005/RSSReaderAPP/releases)
 2. Enable **"Install from unknown sources"**
 3. Open the APK and install
 4. Launch **RSS Reader**
